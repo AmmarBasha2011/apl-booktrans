@@ -1,0 +1,20 @@
+{
+  "name": "booktrans",
+  "package": "booktrans",
+  "version": "1.0.0",
+  "title": "مكتبة booktrans — مكتبة booktrans للغة APL للغة APL",
+  "description": "مكتبة booktrans للغة APL. كلمات عربية للغة APL تلف حزمة booktrans.",
+  "entry": "booktrans_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "booktrans"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "booktrans"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-booktrans"
+}
