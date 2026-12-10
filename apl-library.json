@@ -3,7 +3,7 @@
  "package": "booktrans",
  "version": "1.0.0",
  "title": "مكتبة booktrans للغة APL",
- "description": "مكتبة booktrans للغة APL. كلمات عربية للغة APL تلف حزمة booktrans.",
+ "description": "ترجمة الكتب كاملة بأسماء عربية: قراءة epub وfb2 وHTML وPDF وTXT، وترجمة كل فصل.",
  "entry": "booktrans_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
